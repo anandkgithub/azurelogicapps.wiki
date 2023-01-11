@@ -4,7 +4,7 @@ Welcome to the Order POC using azure logic app
 2. Order exceptions and audit messages will be stored in service bus using queues
 3. Audit messges store into DB and blob storage 
 4. Order Notification workflow uses webhook url 
-5. Back-end services uses Node.js with ngnrok for publicly accessible web URL (there two node services running 1) Order Accepted 2) Order completed)
+5. Back-end services uses Node.js with ngnrok for publicly accessible web URL (there two node services running 1) Order Created 2) Order completed)
 
 
 
