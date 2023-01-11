@@ -12,11 +12,12 @@ Welcome to the Order POC using azure logic app
 ![azurelogicapp_poc](https://user-images.githubusercontent.com/13168047/211823322-f886a065-c400-4244-90ce-9ffcb2d68c02.jpg)
 
 
-
-ngrok command
+Order Initiated workflow execution flow 
+1. run node js for order created service
+2. ngrok command and register
 ![image](https://user-images.githubusercontent.com/13168047/211832790-de65f7e0-2bbb-4c1d-b9e2-22bc6f8bdb34.png)
 
-Azure logic apps workflow 
+3. Execute the workflow in azure portal 
 
 ![image](https://user-images.githubusercontent.com/13168047/211833226-e4d008cc-f554-4c94-9d6e-6ecb6549d8f4.png)
 ![image](https://user-images.githubusercontent.com/13168047/211833320-4e38b8cf-7659-40e7-9dd5-6e955a38ce07.png)
